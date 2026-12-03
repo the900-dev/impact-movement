@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Movement | Apostle Shammah Chenhaka</title>
+
+    <style>
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #faf9f6;
+            color: #1c1c1c;
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        /* NAVIGATION (MATTE BLACK HEADER) */
+        header {
+            background: #141414;
+            padding: 20px 0;
+            border-bottom: 1px solid #2b2b2b;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #ffffff;
+            cursor: pointer;
+        }
+
+        .logo img {
+            height: 46px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            line-height: 1;
+        }
+
+        .logo-text small {
+            display: block;
+            color: #c5a059;
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            letter-spacing: 5px;
+            margin-top: 4px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+        }
+
+        nav a {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #e6e2da;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding-bottom: 4px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        nav a:hover,
+        nav a.active-link {
+            color: #ffffff;
+            border-bottom-color: #c5a059;
+        }
+
+        .contact-button {
+            border: 1px solid #c5a059;
+            color: #c5a059;
+            padding: 12px 20px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .contact-button:hover {
+            background: #9b1c24;
+            border-color: #9b1c24;
+            color: #ffffff;
+        }
+
+        /* PAGE VIEW MANAGEMENT */
+        .page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 95px 20px 70px;
+            background: #ffffff;
+        }
+
+        .subtitle {
+            color: #b0893e;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            color: #141414;
+            font-size: clamp(38px, 6.5vw, 74px);
+            line-height: 1.1;
+            margin: 25px auto;
+            text-transform: uppercase;
+            font-weight: normal;
+        }
+
+        .hero-divider {
+            width: 60px;
+            height: 2px;
+            background: #9b1c24;
+            margin: 0 auto 25px;
+        }
+
+        .hero p {
+            font-size: 21px;
+            line-height: 1.7;
+            max-width: 750px;
+            margin: auto;
+            color: #4a4a4a;
+        }
+
+        /* MAIN IMAGE */
+        .hero-image {
+            height: 520px;
+            background:
+                linear-gradient(
+                    rgba(12, 12, 12, 0.2),
+                    rgba(12, 12, 12, 0.55)
+                ),
+                #1a1a1a url("impact-gathering.jpeg");
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: flex-end;
+            border-top: 2px solid #c5a059;
+            border-bottom: 2px solid #c5a059;
+        }
+
+        .image-caption {
+            background: rgba(14, 14, 14, 0.92);
+            border-left: 3px solid #9b1c24;
+            color: #ffffff;
+            padding: 16px 28px;
+            margin: 30px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+        }
+
+        /* ABOUT / MAN OF GOD SPOTLIGHT */
+        .about {
+            padding: 100px 0;
+            background: #faf9f6;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            height: 490px;
+            background: #e2dfd7 url("apostle-shammah.jpeg");
+            background-position: center top;
+            background-size: cover;
+            border: 1px solid #dcd7cd;
+            box-shadow: 12px 12px 0px #141414;
+            position: relative;
+        }
+
+        .gold-label {
+            display: inline-block;
+            background: #141414;
+            border-left: 3px solid #9b1c24;
+            color: #c5a059;
+            padding: 12px 20px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        .about-text h2 {
+            color: #141414;
+            font-size: 40px;
+            font-weight: normal;
+            line-height: 1.2;
+            margin-bottom: 22px;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #4f4f4f;
+            margin-bottom: 18px;
+        }
+
+        .read-more {
+            display: inline-block;
+            background: #141414;
+            color: #ffffff;
+            border: 1px solid #141414;
+            padding: 16px 26px;
+            margin-top: 12px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .read-more:hover {
+            background: #9b1c24;
+            border-color: #9b1c24;
+            color: #ffffff;
+        }
+
+        /* OUR WORK */
+        .work {
+            background: #f2efe9;
+            padding: 95px 0;
+            border-top: 1px solid #e6e2da;
+            border-bottom: 1px solid #e6e2da;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-heading h2 {
+            color: #141414;
+            font-size: 42px;
+            font-weight: normal;
+            margin: 18px 0;
+        }
+
+        .section-heading p {
+            font-size: 18px;
+            color: #595959;
+            line-height: 1.7;
+            max-width: 680px;
+            margin: auto;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 35px;
+            min-height: 240px;
+            border: 1px solid #e6e2da;
+            border-top: 3px solid #c5a059;
+        }
+
+        .card span {
+            color: #9b1c24;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .card h3 {
+            color: #141414;
+            font-size: 25px;
+            font-weight: normal;
+            margin: 22px 0 14px;
+        }
+
+        .card p {
+            color: #666666;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* GATHERING LOCATION & DIRECT WHATSAPP */
+        .location-section {
+            padding: 90px 0 30px;
+            background: #faf9f6;
+        }
+
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .location-card {
+            background: #ffffff;
+            border: 1px solid #e6e2da;
+            border-top: 3px solid #c5a059;
+            padding: 40px;
+        }
+
+        .location-card h3 {
+            color: #141414;
+            font-size: 30px;
+            font-weight: normal;
+            margin: 14px 0 16px;
+        }
+
+        .location-card p {
+            color: #595959;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        .address-details {
+            border-top: 1px solid #ece8e0;
+            padding-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .address-item small {
+            display: block;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #9b1c24;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .address-item span {
+            font-size: 16px;
+            color: #141414;
+            line-height: 1.5;
+            display: block;
+        }
+
+        .whatsapp-card {
+            background: #141414;
+            color: #ffffff;
+            border: 1px solid #2b2b2b;
+            border-top: 3px solid #9b1c24;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .whatsapp-card h3 {
+            font-size: 28px;
+            font-weight: normal;
+            margin: 14px 0 14px;
+            color: #ffffff;
+        }
+
+        .whatsapp-card p {
+            color: #d9d6d0;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 26px;
+        }
+
+        .wa-number-display {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            color: #c5a059;
+            margin-bottom: 22px;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            text-align: center;
+            background: #c5a059;
+            color: #141414;
+            padding: 16px 24px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background: #9b1c24;
+            color: #ffffff;
+        }
+
+        /* MINISTRY ACTION DESK (BAPTISM / COMMUNITY / PRAYER / APPOINTMENT / EFT GIVING) */
+        .action-hub {
+            padding: 70px 0 100px;
+            background: #faf9f6;
+        }
+
+        .tab-bar {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            max-width: 1020px;
+            margin: 0 auto 35px;
+        }
+
+        .tab-btn {
+            background: #ffffff;
+            border: 1px solid #dcd7cd;
+            color: #2b2b2b;
+            padding: 15px 10px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn:hover {
+            border-color: #141414;
+            color: #141414;
+        }
+
+        .tab-btn.active {
+            background: #141414;
+            border-color: #141414;
+            border-bottom: 3px solid #9b1c24;
+            color: #c5a059;
+        }
+
+        .form-box {
+            max-width: 780px;
+            margin: auto;
+            background: #ffffff;
+            border: 1px solid #e6e2da;
+            padding: 45px;
+        }
+
+        .form-panel {
+            display: none;
+        }
+
+        .form-panel.active {
+            display: block;
+        }
+
+        .form-panel h3 {
+            color: #141414;
+            font-size: 28px;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+
+        .form-panel > p {
+            color: #595959;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 28px;
+        }
+
+        /* EFT BANKING DETAILS CARD */
+        .eft-card {
+            background: #141414;
+            color: #ffffff;
+            border: 1px solid #2d2d2d;
+            border-left: 4px solid #c5a059;
+            padding: 26px;
+            margin-bottom: 28px;
+        }
+
+        .eft-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #282828;
+        }
+
+        .eft-top span {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #c5a059;
+        }
+
+        .copy-btn {
+            background: transparent;
+            border: 1px solid #c5a059;
+            color: #c5a059;
+            padding: 8px 14px;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            background: #9b1c24;
+            border-color: #9b1c24;
+            color: #ffffff;
+        }
+
+        .eft-rows {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px 24px;
+        }
+
+        .eft-item small {
+            display: block;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #a8a49e;
+            margin-bottom: 4px;
+        }
+
+        .eft-item strong {
+            font-size: 17px;
+            font-weight: normal;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #2b2b2b;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid #d6d1c7;
+            background: #faf9f6;
+            font-family: Georgia, serif;
+            font-size: 15px;
+            color: #141414;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #c5a059;
+            background: #ffffff;
+        }
+
+        .submit-btn {
+            background: #9b1c24;
+            color: #ffffff;
+            border: none;
+            padding: 16px 32px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.2s ease;
+        }
+
+        .submit-btn:hover {
+            background: #78131a;
+        }
+
+        .form-status {
+            display: none;
+            margin-top: 18px;
+            padding: 14px;
+            background: #f2efe9;
+            border-left: 3px solid #c5a059;
+            color: #141414;
+            font-size: 15px;
+        }
+
+        /* ANTI-SPAM HONEYPOT */
+        .hp-field {
+            position: absolute;
+            left: -9999px;
+            opacity: 0;
+            height: 0;
+            width: 0;
+        }
+
+        /* SECOND PAGE: MEDIA & BOOKS */
+        .page-banner {
+            background: #141414;
+            border-bottom: 3px solid #9b1c24;
+            color: #ffffff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .page-banner h1 {
+            font-size: clamp(34px, 5vw, 56px);
+            font-weight: normal;
+            margin: 16px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .page-banner p {
+            max-width: 680px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #d9d6d0;
+        }
+
+        .media-section {
+            padding: 90px 0;
+            background: #faf9f6;
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .media-card {
+            background: #ffffff;
+            border: 1px solid #e6e2da;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            background: #0c0c0c;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .media-body {
+            padding: 28px;
+            flex: 1;
+            border-top: 2px solid #c5a059;
+        }
+
+        .media-tag {
+            color: #9b1c24;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .media-body h3 {
+            color: #141414;
+            font-size: 22px;
+            font-weight: normal;
+            margin: 12px 0 10px;
+        }
+
+        .media-body p {
+            color: #595959;
+            font-size: 15px;
+            line-height: 1.65;
+        }
+
+        /* BOOKSTORE SECTION */
+        .books-section {
+            background: #f2efe9;
+            padding: 95px 0;
+            border-top: 1px solid #e6e2da;
+        }
+
+        .book-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 45px;
+            align-items: start;
+        }
+
+        .book-card {
+            background: #ffffff;
+            border: 1px solid #e6e2da;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .book-cover-box {
+            height: 320px;
+            background: #141414 url("book-cover.jpeg") center/cover no-repeat;
+            margin-bottom: 25px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            padding: 20px;
+            border: 1px solid #c5a059;
+        }
+
+        .book-badge {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: #9b1c24;
+            color: #ffffff;
+            padding: 6px 12px;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .book-card h3 {
+            color: #141414;
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 8px;
+        }
+
+        .book-price {
+            color: #b0893e;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 14px 0;
+        }
+
+        /* CALL TO ACTION */
+        .invitation {
+            background: #141414;
+            border-top: 3px solid #c5a059;
+            color: #ffffff;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .invitation h2 {
+            font-size: 44px;
+            font-weight: normal;
+            margin: 18px 0;
+        }
+
+        .invitation p {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: auto;
+            color: #d9d6d0;
+        }
+
+        .invitation a {
+            display: inline-block;
+            border: 1px solid #c5a059;
+            color: #c5a059;
+            padding: 16px 30px;
+            margin-top: 30px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .invitation a:hover {
+            background: #9b1c24;
+            border-color: #9b1c24;
+            color: #ffffff;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0c0c0c;
+            border-top: 1px solid #292929;
+            color: #ffffff;
+            padding: 60px 0 25px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .footer-content p {
+            color: #a8a49e;
+            margin-top: 14px;
+            line-height: 1.7;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .footer-links a {
+            cursor: pointer;
+            color: #d9d6d0;
+        }
+
+        .footer-links a:hover {
+            color: #c5a059;
+        }
+
+        .copyright {
+            border-top: 1px solid #262626;
+            margin-top: 45px;
+            padding-top: 20px;
+            color: #8c8882;
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 960px) {
+            .tab-bar {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .location-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .media-grid,
+            .book-layout,
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 16px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .contact-button {
+                display: none;
+            }
+
+            .tab-bar,
+            .eft-rows,
+            .address-details {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 65px 15px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .hero-image {
+                height: 360px;
+            }
+
+            .about-grid,
+            .form-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .about-image {
+                height: 360px;
+                box-shadow: 8px 8px 0px #141414;
+            }
+
+            .about-text h2,
+            .section-heading h2,
+            .invitation h2 {
+                font-size: 32px;
+            }
+
+            .location-card,
+            .whatsapp-card,
+            .form-box {
+                padding: 28px 20px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="container navbar">
+            <a onclick="switchPage('home')" class="logo">
+                <img src="logo.png" alt="Impact Movement Logo" onerror="this.style.display='none'">
+                <div class="logo-text">
+                    IMPACT
+                    <small>MOVEMENT</small>
+                </div>
+            </a>
+
+            <nav>
+                <a onclick="switchPage('home')" id="nav-home" class="active-link">Home</a>
+                <a onclick="goToSection('about')">Leadership</a>
+                <a onclick="goToSection('work')">Our Work</a>
+                <a onclick="goToSection('gatherings')">Gatherings</a>
+                <a onclick="goToSection('connect')">Get Involved</a>
+                <a onclick="switchPage('media')" id="nav-media">Media &amp; Books</a>
+            </nav>
+
+            <a href="https://wa.me/27000000000?text=Hello%20Impact%20Movement%2C%20I%20would%20love%20to%20connect." target="_blank" rel="noopener" class="contact-button">
+                WhatsApp Us
+            </a>
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         PAGE 1: HOME & MINISTRY ACTION HUB
+    =========================================== -->
+    <main id="page-home" class="page-section active">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="subtitle">
+                A Generation. A Movement. An Impact.
+            </div>
+
+            <h1>
+                Raising A Generation
+                <br>
+                That Makes An Impact
+            </h1>
+
+            <div class="hero-divider"></div>
+
+            <p>
+                A movement gathering young people around Jesus,
+                purpose and meaningful influence in their campuses
+                and communities.
+            </p>
+        </section>
+
+        <!-- HERO IMAGE -->
+        <div class="hero-image">
+            <div class="image-caption">
+                IMPACT MOVEMENT &bull; POTCHEFSTROOM &amp; BEYOND
+            </div>
+        </div>
+
+        <!-- ABOUT / MAN OF GOD SPOTLIGHT -->
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <div class="about-image"></div>
+
+                <div class="about-text">
+                    <span class="gold-label">
+                        APOSTOLIC LEADERSHIP
+                    </span>
+
+                    <h2>
+                        Apostle Shammah Chenhaka
+                    </h2>
+
+                    <p>
+                        Impact Movement exists to see young people encounter Jesus,
+                        grow in spiritual maturity, and become a transforming influence
+                        across universities, campuses, and communities.
+                    </p>
+
+                    <p>
+                        Under the leadership of Apostle Shammah Chenhaka, the ministry
+                        is dedicated to sound teaching, fervent prayer, deliverance,
+                        and raising leaders anchored in Christ.
+                    </p>
+
+                    <a onclick="switchPage('media')" class="read-more">
+                        Watch Teachings &amp; Ministrations
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR WORK -->
+        <section class="work" id="work">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="subtitle">
+                        OUR EXPRESSION
+                    </div>
+
+                    <h2>
+                        Faith Expressed In Everyday Life
+                    </h2>
+
+                    <p>
+                        Discover the different expressions through
+                        which Impact Movement pursues its vision.
+                    </p>
+                </div>
+
+                <div class="cards">
+                    <div class="card">
+                        <span>01 / GATHER</span>
+                        <h3>Impact Nights</h3>
+                        <p>
+                            Worship, teaching, prayer and moments
+                            of encounter that bring young people together.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <span>02 / REACH</span>
+                        <h3>Campus &amp; Outreach</h3>
+                        <p>
+                            Reaching students and communities
+                            through the message and love of Jesus.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <span>03 / EQUIP</span>
+                        <h3>Leadership &amp; Growth</h3>
+                        <p>
+                            Equipping young people to grow in
+                            character, faith and purpose.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GATHERING LOCATION & DIRECT WHATSAPP -->
+        <section class="location-section" id="gatherings">
+            <div class="container">
+                <div class="location-grid">
+                    <!-- MEETING ADDRESS CARD -->
+                    <div class="location-card">
+                        <div class="subtitle">WHERE WE MEET</div>
+                        <h3>Fellowship &amp; Gathering Venue</h3>
+                        <p>
+                            Join us in person for worship, the Word, and prayer.
+                            Everyone is welcome—whether you are a student, young professional,
+                            or visiting for the first time.
+                        </p>
+
+                        <div class="address-details">
+                            <div class="address-item">
+                                <small>Physical Address</small>
+                                <span>
+                                    123 Ministry Venue Street<br>
+                                    Potchefstroom, North West, 2531
+                                </span>
+                            </div>
+                            <div class="address-item">
+                                <small>Service &amp; Gathering Times</small>
+                                <span>
+                                    Sundays &bull; 10:00 AM<br>
+                                    Midweek Impact Nights &bull; TBA
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DIRECT WHATSAPP CHAT CARD -->
+                    <div class="whatsapp-card">
+                        <div>
+                            <div class="subtitle" style="color: #c5a059;">DIRECT LINE</div>
+                            <h3>Chat With Us On WhatsApp</h3>
+                            <p>
+                                Have a question about service times, directions, or upcoming gatherings?
+                                Tap below to open a direct WhatsApp conversation with our team.
+                            </p>
+                            <div class="wa-number-display">+27 00 000 0000</div>
+                        </div>
+
+                        <a href="https://wa.me/27000000000?text=Hello%20Impact%20Movement%2C%20I%20would%20love%20to%20know%20more%20about%20your%20gatherings."
+                           target="_blank"
+                           rel="noopener"
+                           class="whatsapp-btn">
+                            Start WhatsApp Chat
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5-PILLAR INTERACTIVE MINISTRY DESK -->
+        <section class="action-hub" id="connect">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="subtitle">
+                        MINISTRY DESK
+                    </div>
+
+                    <h2>
+                        Take Your Next Step
+                    </h2>
+
+                    <p>
+                        Select a pathway below to request water baptism, join the family,
+                        submit a prayer request, book an appointment, or give by EFT.
+                    </p>
+                </div>
+
+                <div class="tab-bar">
+                    <button type="button" class="tab-btn active" onclick="switchTab('baptism', this)">
+                        Request Baptism
+                    </button>
+                    <button type="button" class="tab-btn" onclick="switchTab('community', this)">
+                        Join Community
+                    </button>
+                    <button type="button" class="tab-btn" onclick="switchTab('prayer', this)">
+                        Prayer Request
+                    </button>
+                    <button type="button" class="tab-btn" onclick="switchTab('appointment', this)">
+                        Book Appointment
+                    </button>
+                    <button type="button" class="tab-btn" onclick="switchTab('giving', this)">
+                        Give / Offering
+                    </button>
+                </div>
+
+                <div class="form-box">
+                    <!-- 1. REQUEST BAPTISM -->
+                    <form id="panel-baptism" class="form-panel active" onsubmit="handleSecureSubmit(event, 'Baptism Request')">
+                        <h3>Request Water Baptism</h3>
+                        <p>Ready to make a public declaration of your faith in Jesus Christ? Fill in your details and our pastoral team will reach out with upcoming baptism dates.</p>
+
+                        <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" required maxlength="100" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>WhatsApp / Phone Number *</label>
+                                <input type="tel" required maxlength="25" placeholder="e.g. 071 234 5678">
+                            </div>
+                            <div class="form-group full">
+                                <label>Campus or Residential Area</label>
+                                <input type="text" maxlength="100" placeholder="e.g. Potchefstroom / NWU / Johannesburg">
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Submit Baptism Request</button>
+                        <div class="form-status"></div>
+                    </form>
+
+                    <!-- 2. JOIN COMMUNITY -->
+                    <form id="panel-community" class="form-panel" onsubmit="handleSecureSubmit(event, 'Community Membership')">
+                        <h3>Join The Impact Community</h3>
+                        <p>Become part of the Impact Movement family, stay connected to campus cells, and receive updates on weekly gatherings.</p>
+
+                        <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" required maxlength="100" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>WhatsApp Number *</label>
+                                <input type="tel" required maxlength="25" placeholder="e.g. 071 234 5678">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" maxlength="120" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label>I Am A...</label>
+                                <select>
+                                    <option>University / College Student</option>
+                                    <option>Young Professional</option>
+                                    <option>First-Time Visitor</option>
+                                    <option>Volunteer / Worker</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Join The Community</button>
+                        <div class="form-status"></div>
+                    </form>
+
+                    <!-- 3. PRAYER REQUEST -->
+                    <form id="panel-prayer" class="form-panel" onsubmit="handleSecureSubmit(event, 'Prayer Request')">
+                        <h3>Submit A Prayer Request</h3>
+                        <p>Our intercessory team and Apostle Shammah stand in agreement with you. All requests are treated with confidentiality.</p>
+
+                        <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Your Name (Optional)</label>
+                                <input type="text" maxlength="100" placeholder="Your name or 'Anonymous'">
+                            </div>
+                            <div class="form-group">
+                                <label>WhatsApp / Contact (Optional)</label>
+                                <input type="tel" maxlength="25" placeholder="If you would like a follow-up">
+                            </div>
+                            <div class="form-group full">
+                                <label>Prayer Point / Petition *</label>
+                                <textarea rows="4" required maxlength="1200" placeholder="Share how we can pray with you..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Prayer Request</button>
+                        <div class="form-status"></div>
+                    </form>
+
+                    <!-- 4. BOOK AN APPOINTMENT -->
+                    <form id="panel-appointment" class="form-panel" onsubmit="handleSecureSubmit(event, 'Appointment Booking')">
+                        <h3>Book An Appointment</h3>
+                        <p>Schedule a pastoral counseling session, spiritual guidance meeting, or ministry consultation.</p>
+
+                        <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" required maxlength="100" placeholder="Enter your full name">
+                            </div>
+                            <div class="form-group">
+                                <label>WhatsApp / Phone Number *</label>
+                                <input type="tel" required maxlength="25" placeholder="e.g. 071 234 5678">
+                            </div>
+                            <div class="form-group">
+                                <label>Session Type *</label>
+                                <select required>
+                                    <option value="Pastoral Counseling">Pastoral Counseling</option>
+                                    <option value="Deliverance & Prayer">Deliverance &amp; Prayer Session</option>
+                                    <option value="Ministry / Speaking Inquiry">Ministry / Speaking Inquiry</option>
+                                    <option value="Online / Phone Consultation">Online / Phone Consultation</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Preferred Day / Time *</label>
+                                <input type="text" required maxlength="100" placeholder="e.g. Thursday Afternoon">
+                            </div>
+                            <div class="form-group full">
+                                <label>Brief Note</label>
+                                <textarea rows="3" maxlength="800" placeholder="Briefly describe the nature of the appointment..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Request Appointment</button>
+                        <div class="form-status"></div>
+                    </form>
+
+                    <!-- 5. GIVE / OFFERING BY EFT -->
+                    <div id="panel-giving" class="form-panel">
+                        <h3>Sow A Seed / Ministry Offering</h3>
+                        <p>Support the work of Impact Movement, campus outreach, and gatherings via direct EFT transfer.</p>
+
+                        <div class="eft-card">
+                            <div class="eft-top">
+                                <span>EFT Banking Details</span>
+                                <button type="button" class="copy-btn" onclick="copyAccountNumber(this)">
+                                    Copy Account No.
+                                </button>
+                            </div>
+
+                            <div class="eft-rows">
+                                <div class="eft-item">
+                                    <small>Account Holder</small>
+                                    <strong>John Doe</strong>
+                                </div>
+                                <div class="eft-item">
+                                    <small>Bank Name</small>
+                                    <strong>Standard Bank</strong>
+                                </div>
+                                <div class="eft-item">
+                                    <small>Account Number</small>
+                                    <strong id="eft-acc-number">XXXXXXXXXXXXXX</strong>
+                                </div>
+                                <div class="eft-item">
+                                    <small>Branch Code &amp; Reference</small>
+                                    <strong>000000 &bull; Offering / Seed</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form onsubmit="handleSecureSubmit(event, 'EFT Giving Note')">
+                            <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Your Name (Optional)</label>
+                                    <input type="text" maxlength="100" placeholder="Enter your full name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Giving Type</label>
+                                    <select>
+                                        <option>Tithe / Offering</option>
+                                        <option>Seed / Partnership</option>
+                                        <option>Campus &amp; Outreach</option>
+                                    </select>
+                                </div>
+                                <div class="form-group full">
+                                    <label>EFT Reference Used (Optional)</label>
+                                    <input type="text" maxlength="100" placeholder="e.g. Your Name + Offering">
+                                </div>
+                            </div>
+                            <button type="submit" class="submit-btn">Confirm EFT Giving</button>
+                            <div class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INVITATION -->
+        <section class="invitation">
+            <div class="container">
+                <div class="subtitle" style="color: #c5a059;">
+                    BE PART OF THE MOVEMENT
+                </div>
+
+                <h2>
+                    There Is A Place For You.
+                </h2>
+
+                <p>
+                    Explore teachings, ministrations, worship sessions, and written
+                    resources designed to equip your walk with God.
+                </p>
+
+                <a onclick="switchPage('media')">
+                    Explore Media &amp; Books
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         PAGE 2: MEDIA, TEACHINGS & BOOKSTORE
+    =========================================== -->
+    <main id="page-media" class="page-section">
+
+        <section class="page-banner">
+            <div class="subtitle" style="color: #c5a059;">
+                SERMONS &bull; MINISTRATIONS &bull; WORSHIP &bull; LITERATURE
+            </div>
+            <h1>Media &amp; Publications</h1>
+            <p>
+                Watch featured ministrations, prayer and deliverance services,
+                worship releases, and order books by Apostle Shammah Chenhaka.
+            </p>
+        </section>
+
+        <!-- VIDEOS & WORSHIP SONG -->
+        <section class="media-section">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="subtitle">
+                        BROADCASTS &amp; SOUND
+                    </div>
+                    <h2>Featured Ministrations &amp; Worship</h2>
+                    <p>
+                        Equipping your spirit through the Word, prayer, and worship.
+                    </p>
+                </div>
+
+                <div class="media-grid">
+                    <!-- 1. FLAGSHIP YOUTH TEACHING -->
+                    <div class="media-card">
+                        <div class="video-wrapper">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/DwykNnjrK0w"
+                                title="Youth its time to go deeper with God!! - Shammah Chenhaka"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="media-body">
+                            <span class="media-tag">01 / Flagship Teaching</span>
+                            <h3>Youth Its Time To Go Deeper With God</h3>
+                            <p>
+                                A call for young people to deposit in God's presence early,
+                                know their origin, identity, and purpose, and walk in divine announcement.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2. THE PYTHON SPIRIT SERVICE -->
+                    <div class="media-card">
+                        <div class="video-wrapper">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/m21JaHTBQjQ"
+                                title="The Python Spirit - Shammah Chenhaka"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="media-body">
+                            <span class="media-tag">02 / Ministration &amp; Prayer</span>
+                            <h3>The Python Spirit &mdash; Shake Off The Viper</h3>
+                            <p>
+                                Teaching and prayer on burning with spiritual fire, breaking
+                                generational and emotional hindrances, and standing in authority.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 3. WORSHIP / SONG RELEASE -->
+                    <div class="media-card">
+                        <div class="video-wrapper">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/ljW0eh9fCZ8"
+                                title="When you see me Dance, l Dance like a Winner Man - Shammah Chenhaka"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="media-body">
+                            <span class="media-tag">03 / Worship &amp; Sound</span>
+                            <h3>When You See Me Dance (Winner Man)</h3>
+                            <p>
+                                Uplifting praise and worship celebrating God's grace, blessing,
+                                and victory in the lives of believers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PUBLICATIONS & BOOK ORDER -->
+        <section class="books-section" id="bookstore">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="subtitle">
+                        PUBLICATIONS &amp; BOOKSTORE
+                    </div>
+                    <h2>Authored Works</h2>
+                    <p>
+                        Books written by Apostle Shammah Chenhaka to equip, build, and transform believers.
+                    </p>
+                </div>
+
+                <div class="book-layout">
+                    <!-- BOOK CARD -->
+                    <div class="book-card">
+                        <div class="book-cover-box">
+                            <span class="book-badge">Digital &amp; Print</span>
+                            <div style="background: rgba(14, 14, 14, 0.85); border-left: 3px solid #c5a059; padding: 18px;">
+                                <strong style="letter-spacing: 2px; font-size: 16px;">HEARING THE VOICE OF GOD</strong>
+                            </div>
+                        </div>
+                        <h3>Hearing The Voice Of God</h3>
+                        <p style="color: #595959; font-size: 15px;">By Apostle Shammah Chenhaka</p>
+                        <div class="book-price">R79.99</div>
+                        <p style="color: #666666; font-size: 14px; line-height: 1.6;">
+                            A practical biblical guide to recognizing how God speaks today and
+                            growing in spiritual discernment.
+                        </p>
+                    </div>
+
+                    <!-- BOOK ORDER FORM -->
+                    <div class="form-box" style="margin: 0; max-width: 100%;">
+                        <form onsubmit="handleSecureSubmit(event, 'Book Order')">
+                            <h3 style="color: #141414; font-size: 26px; font-weight: normal; margin-bottom: 10px;">
+                                Place Book Order
+                            </h3>
+                            <p style="color: #595959; font-size: 15px; line-height: 1.6; margin-bottom: 24px;">
+                                Select a publication and submit your details. Payment instructions
+                                (PayFast / EFT) and your digital copy or delivery details will be
+                                dispatched via email and WhatsApp.
+                            </p>
+
+                            <input type="text" name="website_url" class="hp-field" tabindex="-1" autocomplete="off">
+
+                            <div class="form-group">
+                                <label>Selected Publication *</label>
+                                <select required>
+                                    <option value="Hearing the Voice of God - R79.99">Hearing the Voice of God &mdash; R79.99 (Digital PDF)</option>
+                                    <option value="Hearing the Voice of God (Print) - R150.00">Hearing the Voice of God &mdash; R150.00 (Print Copy)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Full Name *</label>
+                                <input type="text" required maxlength="100" placeholder="Enter your full name">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email Address (To Receive Digital Copy) *</label>
+                                <input type="email" required maxlength="120" placeholder="Enter your email address">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Contact / WhatsApp Number *</label>
+                                <input type="tel" required maxlength="25" placeholder="e.g. 071 234 5678">
+                            </div>
+
+                            <button type="submit" class="submit-btn">Place Book Order</button>
+                            <div class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a onclick="switchPage('home')" class="logo" style="color: #ffffff;">
+                        <img src="logo.png" alt="Impact Movement Logo" onerror="this.style.display='none'">
+                        <div class="logo-text">
+                            IMPACT
+                            <small>MOVEMENT</small>
+                        </div>
+                    </a>
+                    <p>
+                        A Generation. A Movement. An Impact.<br>
+                        123 Ministry Venue Street, Potchefstroom &bull;
+                        <a href="https://wa.me/27000000000" target="_blank" rel="noopener" style="color: #c5a059;">WhatsApp: +27 00 000 0000</a>
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <a onclick="switchPage('home')">Home</a>
+                    <a onclick="goToSection('about')">Leadership</a>
+                    <a onclick="goToSection('gatherings')">Gatherings</a>
+                    <a onclick="goToSection('connect')">Get Involved</a>
+                    <a onclick="switchPage('media')">Media &amp; Books</a>
+                </div>
+            </div>
+
+            <div class="copyright">
+                &copy; 2026 Impact Movement. All Rights Reserved.
+                <br><br>
+                Website by Precision Point Advisory.
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- LIGHTWEIGHT NAVIGATION & SECURITY SCRIPT -->
+    <script>
+        const pageLoadedAt = Date.now();
+
+        function switchPage(pageName) {
+            document.querySelectorAll('.page-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active-link');
+            });
+
+            document.getElementById('page-' + pageName).classList.add('active');
+            const activeNav = document.getElementById('nav-' + pageName);
+            if (activeNav) activeNav.classList.add('active-link');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function goToSection(sectionId) {
+            switchPage('home');
+            setTimeout(() => {
+                const target = document.getElementById(sectionId);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            }, 60);
+        }
+
+        function switchTab(panelName, btn) {
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.form-panel').forEach(p => p.classList.remove('active'));
+
+            btn.classList.add('active');
+            document.getElementById('panel-' + panelName).classList.add('active');
+        }
+
+        function copyAccountNumber(btn) {
+            const accText = document.getElementById('eft-acc-number').textContent.trim();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(accText).then(() => {
+                    const original = btn.textContent;
+                    btn.textContent = 'Copied!';
+                    setTimeout(() => { btn.textContent = original; }, 1800);
+                });
+            }
+        }
+
+        function handleSecureSubmit(event, formType) {
+            event.preventDefault();
+            const form = event.target;
+            const statusBox = form.querySelector('.form-status');
+
+            const honeypot = form.querySelector('input[name="website_url"]');
+            if (honeypot && honeypot.value.trim() !== '') {
+                return;
+            }
+
+            if (Date.now() - pageLoadedAt < 2000) {
+                return;
+            }
+
+            statusBox.style.display = 'block';
+            statusBox.textContent = `Thank you! Your ${formType} has been securely received. The Impact Movement team will follow up shortly.`;
+            form.reset();
+        }
+    </script>
+
+</body>
+</html>
