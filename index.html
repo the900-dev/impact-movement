@@ -996,11 +996,23 @@
         }
 
         .book-cover-thumb {
-            height: 210px;
-            background-color: #141414;
-            background-position: center;
-            background-size: cover;
+            width: 100%;
+            height: 220px;
+            background: #141414;
             border-bottom: 1px solid #e6e2da;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px;
+        }
+
+        .book-cover-thumb img {
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
         }
 
         .book-card-content {
@@ -2035,7 +2047,9 @@
                 <div class="books-catalog">
                     <!-- BOOK 1: book 1.jpeg -->
                     <div class="book-item-card featured">
-                        <div class="book-cover-thumb" style="background-image: url('book 1.jpeg');" role="img" aria-label="Hearing God for Yourself and for Others cover"></div>
+                        <div class="book-cover-thumb">
+                            <img src="book%201.jpeg" alt="Hearing God for Yourself and for Others cover">
+                        </div>
                         <div class="book-card-content">
                             <div>
                                 <span class="book-num">Book 01 &bull; Amazon #1 Bestseller</span>
@@ -2059,7 +2073,9 @@
 
                     <!-- BOOK 2: book 2.jpeg -->
                     <div class="book-item-card">
-                        <div class="book-cover-thumb" style="background-image: url('book 2.jpeg');" role="img" aria-label="Fasting and Praying for Yourself and for Others cover"></div>
+                        <div class="book-cover-thumb">
+                            <img src="book%202.jpeg" alt="Fasting and Praying for Yourself and for Others cover">
+                        </div>
                         <div class="book-card-content">
                             <div>
                                 <span class="book-num">Book 02</span>
@@ -2083,7 +2099,9 @@
 
                     <!-- BOOK 3: book 3.jpeg -->
                     <div class="book-item-card">
-                        <div class="book-cover-thumb" style="background-image: url('book 3.jpeg');" role="img" aria-label="Leading Yourself and Others cover"></div>
+                        <div class="book-cover-thumb">
+                            <img src="book%203.jpeg" alt="Leading Yourself and Others cover">
+                        </div>
                         <div class="book-card-content">
                             <div>
                                 <span class="book-num">Book 03</span>
@@ -2107,7 +2125,9 @@
 
                     <!-- BOOK 4: book 4.jpeg -->
                     <div class="book-item-card">
-                        <div class="book-cover-thumb" style="background-image: url('book 4.jpeg');" role="img" aria-label="Deliverance for Yourself and Others cover"></div>
+                        <div class="book-cover-thumb">
+                            <img src="book%204.jpeg" alt="Deliverance for Yourself and Others cover">
+                        </div>
                         <div class="book-card-content">
                             <div>
                                 <span class="book-num">Book 04</span>
@@ -2131,7 +2151,9 @@
 
                     <!-- BOOK 5: book 5.jpeg -->
                     <div class="book-item-card">
-                        <div class="book-cover-thumb" style="background-image: url('book 5.jpeg');" role="img" aria-label="Healing for Yourself and Others cover"></div>
+                        <div class="book-cover-thumb">
+                            <img src="book%205.jpeg" alt="Healing for Yourself and Others cover">
+                        </div>
                         <div class="book-card-content">
                             <div>
                                 <span class="book-num">Book 05</span>
